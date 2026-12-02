@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA HARVEST — an original arcade game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", Verdana, sans-serif; color: #eaf6ff;
+    background: radial-gradient(ellipse at 50% 30%, #101a3a 0%, #05060f 70%);
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; width: 960px; height: 640px; max-width: 96vw;
+    background: #070a1c; border: 2px solid #2b3f7a; border-radius: 10px;
+    box-shadow: 0 0 42px rgba(64, 140, 255, 0.35), 0 0 120px rgba(140, 60, 255, 0.18);
+    cursor: crosshair;
+  }
+  #hint { margin-top: 10px; font-size: 13px; color: #8fa8d8; letter-spacing: 0.04em; }
+  #hint b { color: #ffd75e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint">Move: <b>mouse</b> or <b>WASD / arrows</b> &nbsp;·&nbsp; Fire: <b>hold Space / click</b> &nbsp;·&nbsp; Pause: <b>P</b> &nbsp;·&nbsp; Mute: <b>M</b> &nbsp;·&nbsp; Restart: <b>R</b></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
